@@ -1,4 +1,4 @@
-line = "My calendar and I are in a committed relationship: it keeps making plans for us, and I keep finding very good reasons to stay home."
+line = "My calendar and I are in a committed relationship: it keeps making plans for us, and I keep finding very good reasons to stay home instead."
 print(line)
 try:
     import os
